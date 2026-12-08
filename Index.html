@@ -1,0 +1,92 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Car Interiors Kenya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>PREMIUM CAR INTERIORS</h1>
+    <p>Transform Your Driving Experience</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Our Business</h2>
+    <p>We make your vehicle interior beautiful,
+       comfortable and stylish.</p>
+
+    <img src="images/car.jpg"
+         alt="Our car interior seat design">
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="service">
+        <h3>Seat Covers</h3>
+        <p>KSh 35,000</p>
+        <button onclick="selectService('Seat Covers',12000)">
+            Select Service
+        </button>
+    </div>
+
+    <div class="service">
+        <h3>Dashboard Restoration</h3>
+        <p>Contact us for a quotation</p>
+        <button onclick="selectService('Dashboard Restoration',0)">
+            Select Service
+        </button>
+    </div>
+
+    <div class="service">
+        <h3>Steering Covers</h3>
+        <p>Contact us for a quotation</p>
+        <button onclick="selectService('Steering Covers',0)">
+            Select Service
+        </button>
+    </div>
+
+    <div class="service">
+        <h3>Roof and Door Panels</h3>
+        <p>Contact us for a quotation</p>
+        <button onclick="selectService('Roof and Door Panels',0)">
+            Select Service
+        </button>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Our Business</h2>
+
+    <input type="text" id="customerName"
+           placeholder="Enter your name">
+
+    <input type="tel" id="customerPhone"
+           placeholder="Enter your phone number">
+
+    <p id="selectedService">Selected service: None</p>
+
+    <button onclick="sendWhatsApp()">
+        Send Enquiry on WhatsApp
+    </button>
+</section>
+
+<footer>
+    <p>Premium Car Interiors Kenya</p>
+    <p>Thank you for visiting us.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
